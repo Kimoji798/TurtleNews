@@ -1,7 +1,71 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "02:05",
+  "date": "2027-01-01",
+  "updatedAt": "02:20",
   "stories": [
+    {
+      "category": "国际",
+      "time": "01:43",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "国际",
+      "time": "01:08",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "国际",
+      "time": "23:49",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "国际",
+      "time": "21:46",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "国际",
+      "time": "21:09",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "科技",
+      "time": "10:29",
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "source": "少数派",
+      "url": "https://sspai.com/post/122084"
+    },
+    {
+      "category": "科技",
+      "time": "07:58",
+      "title": "告别 2026，用这些数据回顾这一年",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+      "source": "少数派",
+      "url": "https://sspai.com/post/121840"
+    },
+    {
+      "category": "科技",
+      "time": "03:04",
+      "title": "城市漫游指南：在神户、在山与海之间散步",
+      "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+      "source": "少数派",
+      "url": "https://sspai.com/post/121822"
+    },
     {
       "category": "科技",
       "time": "00:41",
@@ -11,76 +75,12 @@
       "url": "https://sspai.com/post/121983"
     },
     {
-      "category": "国际",
-      "time": "21:03",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "category": "国际",
-      "time": "18:49",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "category": "国际",
-      "time": "18:02",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "category": "国际",
-      "time": "16:27",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "category": "国际",
-      "time": "16:12",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "category": "科技",
       "time": "09:00",
       "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
       "source": "少数派",
       "url": "https://sspai.com/post/121517"
-    },
-    {
-      "category": "科技",
-      "time": "07:00",
-      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
-      "summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。查看全文",
-      "source": "少数派",
-      "url": "https://sspai.com/post/121770"
-    },
-    {
-      "category": "科技",
-      "time": "05:51",
-      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
-      "summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。查看全文",
-      "source": "少数派",
-      "url": "https://sspai.com/post/121876"
-    },
-    {
-      "category": "科技",
-      "time": "02:13",
-      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
-      "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文",
-      "source": "少数派",
-      "url": "https://sspai.com/post/121562"
     }
   ]
 }
