@@ -1,46 +1,54 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "02:20",
+  "date": "2027-01-02",
+  "updatedAt": "02:22",
   "stories": [
     {
       "category": "国际",
-      "time": "01:43",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "time": "22:20",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "国际",
-      "time": "01:08",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "time": "18:18",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "国际",
-      "time": "23:49",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "time": "17:37",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "国际",
-      "time": "21:46",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "time": "17:12",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "国际",
-      "time": "21:09",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "time": "15:21",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "科技",
+      "time": "09:00",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文",
+      "source": "少数派",
+      "url": "https://sspai.com/post/122079"
     },
     {
       "category": "科技",
@@ -73,14 +81,6 @@
       "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文",
       "source": "少数派",
       "url": "https://sspai.com/post/121983"
-    },
-    {
-      "category": "科技",
-      "time": "09:00",
-      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "source": "少数派",
-      "url": "https://sspai.com/post/121517"
     }
   ]
 }
